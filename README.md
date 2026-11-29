@@ -176,20 +176,20 @@ Typical answer time is 3 to 5 seconds with the Gemini flash-lite model when the 
 
 ```text
 sarkari-saathi/
-├── ui.py                  Streamlit app: home, categories, saved schemes, help, light and dark themes
+├── ui.py                  
 ├── app/
-│   ├── chat.py            Router, conversation memory, small talk, language switching
-│   ├── rag.py             Search, query rewrite, answer generation, AI-provider fallbacks
-│   ├── ingest.py          Downloads the dataset, chunks it, builds the index
-│   ├── data_source.py     Dataset download
-│   ├── evaluate.py        Runs the test questions
-│   └── main.py            Command-line entry point (ui, chat, ask, status, doctor ...)
-├── index/                 chunks.json, notes.json, manifest.json, schemes.faiss, vectors.npy, vectors_api.npy
-├── tests/                 questions.csv, results_manual.csv, results.csv
-├── embed_index.py         Builds the Gemini-embeddings vectors
-├── convert_index.py       Converts the FAISS index to plain vectors (works without faiss)
-├── .streamlit/config.toml Theme settings
-├── .env.example           Settings template
+│   ├── chat.py            
+│   ├── rag.py             
+│   ├── ingest.py          
+│   ├── data_source.py     
+│   ├── evaluate.py        
+│   └── main.py            
+├── index/                 
+├── tests/                 
+├── embed_index.py         
+├── convert_index.py       
+├── .streamlit/config.toml 
+├── .env.example           
 ├── requirements-app.txt
 └── Dockerfile
 ```
@@ -214,7 +214,7 @@ a second provider; run `python app/main.py llmtest`.
 
 ## Limitations
 
-- The data is a snapshot of 37 schemes (central schemes plus a few state schemes). It is not a complete list of
+- The data is a snapshot of almost 200 schemes (central schemes plus a few state schemes). It is not a complete list of
   government schemes, and rules and amounts change.
 - Answers depend on third-party AI services, so quality and speed vary with their load.
 - Hindi and Hinglish work well on the tested questions, but the Hindi test set is small.
