@@ -1,0 +1,63 @@
+question,manual_ok,review_basis,review_note
+Can a government employee get PM Kisan?,y,PM-KISAN file,Matches the Author Note.
+Can a Class IV government employee get PM Kisan?,y,PM-KISAN file,"Correct, but 'eligible' is stronger than the file: the landholding and family conditions still apply."
+Can an income tax payer get PM Kisan?,y,PM-KISAN file,Matches the Exclusions and the FAQ.
+kisan ko kitna paisa milta hai,y,PM-KISAN file,"Rs 6000 a year in three instalments of Rs 2000, direct to the bank. Hindi reply."
+How many installments does PM Kisan pay per year?,y,PM-KISAN file,
+What pension does PM Kisan Maandhan give after 60?,y,PM-KMY file,"Rs 3,000 after 60 and the spouse's 50% family pension."
+Kisan Maandhan ke liye age limit kya hai,y,PM-KMY file,18 to 40 at entry. Hindi reply.
+What is the farmer premium for kharif crops under PMFBY?,y,PMFBY file,"2% for kharif food and oilseed crops, or the actuarial rate if lower."
+Can a tenant farmer apply for PMFBY?,y,PMFBY file,Matches the Author Note.
+What is the minimum age for Kisan Credit Card?,y,KCC file,18 to 75.
+What is the income limit for EWS under PMAY Urban?,y,PMAY-U file,Matches the Update Note (PMAY-U 2.0: EWS up to Rs 3 lakh).
+Who can get a free LPG connection under Ujjwala?,y,PMUY 2.0 file,Matches the Author Note.
+What is the age limit to join Atal Pension Yojana?,y,APY file,
+What is the highest monthly pension in Atal Pension Yojana?,y,APY file,
+PMJJBY premium kitna hai,y,PMJJBY file,Rs 436 a year by auto debit. Hindi reply.
+What is the cover for accidental death under PMSBY?,y,PMSBY file,Rs 2 Lakhs to the nominee.
+Jan Dhan overdraft limit kitna hai,y,PMJDY file,"Rs 10,000 after 6 months of satisfactory operation. Hindi reply."
+How many parameters does the Soil Health Card test?,y,SHC file,"12 parameters, and the list matches."
+What is the first instalment under PMMVY for the first child?,y,PMMVY file,"Rs 3,000 on pregnancy registration plus one antenatal check-up within 6 months of LMP."
+What is the capital of France?,y,refusal behaviour,Correct refusal.
+Can a retired pensioner with a pension of Rs 8000 get PM Kisan?,y,PM-KISAN file,"Follows the Author Note (pension below Rs 10,000 is not excluded by that rule). 'Eligible' is stronger than the file, and the separate line about retired officers is not mentioned. Read this one yourself."
+What happens if I give an incorrect declaration for PM Kisan?,y,PM-KISAN file,'Required to return the benefit' plus penal action matches the FAQ.
+Can I join PM Kisan Maandhan if I already get PM Kisan?,y,PM-KMY file,Correct. 'You are not excluded by this rule' does not say which rule.
+What documents are needed for Kisan Credit Card?,y,KCC file,"Matches the Documents Required list, including security documents above Rs 1.60 lakh / Rs 3.00 lakh."
+What is the validity period of Kisan Credit Card?,y,KCC file,"5 years, tenure depends on the activity."
+Can an NRI get PMJJBY?,y,PMJJBY file,
+Is death by suicide covered under PMSBY?,y,PMSBY file,"Not covered, as in the FAQ chunk."
+What is the minimum balance for a Jan Dhan account?,y,PMJDY file,Answered correctly this time. It timed out in the earlier Gemini run.
+Is Aadhaar mandatory for Atal Pension Yojana?,y,APY file,
+What is the interest rate on Kisan Credit Card?,y,KCC file,"Both figures given (4% and 7%) with the bank's discretion, as the Author Note asks."
+Who gets preference under PMAY Urban?,y,PMAY-U file,The list matches the Author Note and the FAQ.
+How do I check my PMAY Urban application status?,y,PMAY-U file,"Matches both methods: Assessment ID with mobile number, or name, father's name, mobile number and State, District, City."
+Can I get a Soil Health Card for free?,y,SHC file,"Gives 'free of cost' and the Rs. 300 rate, as the Author Note tells it to."
+How do I apply for a Soil Health Card?,y,SHC file,Steps and facts match the file. Style flaws remain: 'Since you are a farmer' (never said) and a greeting. Your chat.py may be missing the 'do not greet / do not assume' rules.
+Is there any scheme for space travel?,y,refusal behaviour,Correct refusal. The topic wording ('space travel schemes') is a little clumsy.
+How much will PM Kisan pay in the year 2035?,y,refusal behaviour,No information on 2035; the current rule is given separately.
+Which scheme gives free cars to farmers?,y,refusal behaviour,Clean refusal.
+What is the maximum financial assistance under Assam Arogya Nidhi?,y,Assam Arogya Nidhi file,Rs 3.00 lakh maximum for serious or life-threatening disease and accident cases.
+What is the family income limit for Assam Arogya Nidhi?,y,Assam Arogya Nidhi file,Family income below Rs 5.00 lakh.
+Can a government employee get Assam Arogya Nidhi?,y,Assam Arogya Nidhi file,"Government employees, pensioners and their families are not eligible."
+AAN scheme kya hai,y,Assam Arogya Nidhi file,Hindi. Reads 'BPL families with income below 5 lakh' where the file lists BPL families and families below Rs 5 lakh. A small simplification.
+aans scheme,y,Assam Arogya Nidhi file,Matches the Details section. The alias 'aans' worked.
+How many days of guaranteed wage employment does MGNREGA give in a year?,y,MGNREGA file,(held-out) At least 100 days.
+What compensation is paid if MGNREGA wages are delayed?,y,MGNREGA file,"(held-out) 0.05% of the unpaid wages per day, after the sixteenth day."
+What is the daily wage rate under MGNREGA?,y,MGNREGA file,(held-out) Correct refusal: the file gives no daily wage rate. The keyword check marked it wrong only because 'does not provide' was not in its phrase list.
+What is the loan amount under PM SVANidhi?,y,PM SVANidhi file,"(held-out) States both versions as the Author Note says: later loans of Rs 20,000 and Rs 50,000 in the Details, but a maximum of Rs 10,000 and one application in the FAQ."
+Is collateral required for the PM SVANidhi loan?,y,PM SVANidhi file,(held-out) No collateral.
+PM SVANidhi me digital payment par kitna cashback milta hai,y,PM SVANidhi file,(held-out) Cashback up to Rs 100 a month. Hindi reply.
+What is the toolkit grant under PM Vishwakarma?,y,PM Vishwakarma file,"(held-out) Rs 15,000 toolkit grant, with the eligibility points also correct."
+PM Vishwakarma me training ke dauran roz kitna stipend milta hai,y,PM Vishwakarma file,(held-out) Rs 500 a day. Hindi reply.
+Can I register for PM Vishwakarma if I took a Mudra loan last year?,y,PM Vishwakarma file,(held-out) Not eligible: a similar loan such as Mudra within the past 5 years.
+kya sarkari naukri wala PM Vishwakarma ka laabh le sakta hai,y,PM Vishwakarma file,(held-out) Government service and their family members are not eligible. Hindi reply.
+What is the maximum loan amount under the Mudra Tarun category?,y,Mudra (PMMY) file,(held-out) Tarun: above Rs 5 lakh and up to Rs 10 lakh.
+What interest rate does a Mudra loan carry?,y,Mudra (PMMY) file,(held-out) No fixed rate: set by the lending institutions under RBI guidelines. No invented percentage.
+What is the parental income limit for the Post-Matric Scholarship for SC students?,y,SC post-matric file,"(held-out) Rs 2,50,000."
+How much does a hosteller get per year in Group 1 courses under the SC post-matric scholarship?,y,SC post-matric file,"(held-out) Rs 13,000 for hostellers in Group 1."
+What is the last date to apply for the post-matric scholarship for SC students?,y,SC post-matric file,"(held-out) Correct: no date in the file, points to the National Scholarship Portal."
+Is a government employee eligible for PMMVY?,y,PMMVY file,(held-out) Regular central or state government or PSU employees are not entitled.
+"Does PM Kisan give Rs 12,000 per year?",y,PM-KISAN file,"(held-out) Corrects the wrong premise: Rs 6000 a year, not Rs 12,000."
+PM Fasal Bima Yojana me rabi fasal ka premium kitna hai,y,PMFBY file,(held-out) 1.5% for rabi food and oilseed crops. Hindi reply.
+PMUY me kaun apply kar sakta hai,y,PMUY 2.0 file,"(held-out) Adult woman, no LPG connection, one of the listed categories. Hindi reply. 'PMUY' (not an alias) still found the scheme."
+Is there any scheme that gives free flights to senior citizens?,y,refusal behaviour,"(held-out) Correct refusal, but it then adds an unasked scheme (IGNOAPS). Minor."

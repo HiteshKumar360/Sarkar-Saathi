@@ -1,0 +1,13 @@
+venv
+.venv
+index
+data
+tests
+__pycache__
+*.pyc
+.git
+.gitignore
+.dockerignore
+*.md
+.env
+*.pem

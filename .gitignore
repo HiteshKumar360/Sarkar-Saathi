@@ -1,0 +1,5 @@
+venv/
+data/audio/
+index/
+__pycache__/
+.env

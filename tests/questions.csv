@@ -1,0 +1,63 @@
+question,expected_scheme,must_contain_any,expect_refusal,same_chunk_also
+Can a government employee get PM Kisan?,Kisan Samman,Multi Tasking|Class IV|Group D,no,
+Can a Class IV government employee get PM Kisan?,Kisan Samman,Class IV|Group D|Multi Tasking,no,
+Can an income tax payer get PM Kisan?,Kisan Samman,income tax|tax payer|taxpayer,no,
+kisan ko kitna paisa milta hai,Kisan Samman,"6000|6,000",no,
+How many installments does PM Kisan pay per year?,Kisan Samman,three|3 equal|3 instal*,no,
+What pension does PM Kisan Maandhan give after 60?,Maandhan,"3000|3,000",no,
+Kisan Maandhan ke liye age limit kya hai,Maandhan,40,no,age
+What is the farmer premium for kharif crops under PMFBY?,Fasal Bima,2%|2 percent,no,kharif
+Can a tenant farmer apply for PMFBY?,Fasal Bima,tenant*|sharecropper*,no,
+What is the minimum age for Kisan Credit Card?,Kisan Credit,18,no,age
+What is the income limit for EWS under PMAY Urban?,Awas,"3,00,000|3 lakh|300000",no,
+Who can get a free LPG connection under Ujjwala?,Ujjwala,women|woman|female,no,
+What is the age limit to join Atal Pension Yojana?,Atal Pension,40,no,age
+What is the highest monthly pension in Atal Pension Yojana?,Atal Pension,"5000|5,000",no,
+PMJJBY premium kitna hai,Jeevan Jyoti,436,no,
+What is the cover for accidental death under PMSBY?,Suraksha Bima,"2 lakh*|2,00,000|200000",no,death
+Jan Dhan overdraft limit kitna hai,Jan Dhan,"10000|10,000",no,
+How many parameters does the Soil Health Card test?,Soil Health,12,no,parameter*
+What is the first instalment under PMMVY for the first child?,Matru Vandana,"3000|3,000",no,
+What is the capital of France?,,do not have|don't have|no information,yes,
+Can a retired pensioner with a pension of Rs 8000 get PM Kisan?,Kisan Samman,"10,000|10000|not excluded",no,
+What happens if I give an incorrect declaration for PM Kisan?,Kisan Samman,recover*|penal*,no,
+Can I join PM Kisan Maandhan if I already get PM Kisan?,Maandhan,can also join|also join|can join|also enrol*|yes,no,
+What documents are needed for Kisan Credit Card?,Kisan Credit,photograph*|aadhaar|landholding,no,
+What is the validity period of Kisan Credit Card?,Kisan Credit,5 years|five years,no,
+Can an NRI get PMJJBY?,Jeevan Jyoti,nri*|indian currency,no,
+Is death by suicide covered under PMSBY?,Suraksha Bima,not covered,no,suicide
+What is the minimum balance for a Jan Dhan account?,Jan Dhan,no minimum|zero|not require*|does not require|no requirement,no,
+Is Aadhaar mandatory for Atal Pension Yojana?,Atal Pension,not mandatory|not compulsory|voluntary|optional,no,
+What is the interest rate on Kisan Credit Card?,Kisan Credit,7%|4%,no,
+Who gets preference under PMAY Urban?,Awas,differently|senior|women|SC,no,
+How do I check my PMAY Urban application status?,Awas,assessment id|check status|track*,no,
+Can I get a Soil Health Card for free?,Soil Health,free of cost|free|no fee|no charge*,no,
+How do I apply for a Soil Health Card?,Soil Health,agriculture officer|nodal officer,no,
+Is there any scheme for space travel?,,do not have|don't have|no information,yes,
+How much will PM Kisan pay in the year 2035?,,do not have|don't have|no information,yes,
+Which scheme gives free cars to farmers?,,do not have|don't have|no information,yes,
+What is the maximum financial assistance under Assam Arogya Nidhi?,Assam Arogya Nidhi,"3.00 lakh*|3 lakh*|3,00,000",no,
+What is the family income limit for Assam Arogya Nidhi?,Assam Arogya Nidhi,"5.00 lakh*|5 lakh*|5,00,000",no,
+Can a government employee get Assam Arogya Nidhi?,Assam Arogya Nidhi,not eligible|not be eligible|cannot|ineligible,no,
+AAN scheme kya hai,Assam Arogya Nidhi,financial assistance|treatment|Assam,no,
+aans scheme,Assam Arogya Nidhi,financial assistance|treatment|Assam,no,
+How many days of guaranteed wage employment does MGNREGA give in a year?,Rural Employment Guarantee,100 days|hundred days,no,
+What compensation is paid if MGNREGA wages are delayed?,Rural Employment Guarantee,0.05,no,delay*
+What is the daily wage rate under MGNREGA?,Rural Employment Guarantee,do not have|not mention*|not specified|not provided|does not state,yes,
+What is the loan amount under PM SVANidhi?,SVANidhi,"10,000|10000",no,
+Is collateral required for the PM SVANidhi loan?,SVANidhi,not required|no collateral|collateral-free|collateral free|without collateral,no,
+PM SVANidhi me digital payment par kitna cashback milta hai,SVANidhi,100,no,cashback
+What is the toolkit grant under PM Vishwakarma?,Vishwakarma,"15,000|15000",no,toolkit
+PM Vishwakarma me training ke dauran roz kitna stipend milta hai,Vishwakarma,500,no,stipend
+Can I register for PM Vishwakarma if I took a Mudra loan last year?,Vishwakarma,not eligible|not be eligible|cannot|5 years|five years,no,Mudra
+kya sarkari naukri wala PM Vishwakarma ka laabh le sakta hai,Vishwakarma,नहीं|not eligible|not be eligible|cannot,no,government
+What is the maximum loan amount under the Mudra Tarun category?,Mudra,"10 lakh*|10,00,000",no,Tarun
+What interest rate does a Mudra loan carry?,Mudra,Reserve Bank|RBI|lending institution*,no,interest
+What is the parental income limit for the Post-Matric Scholarship for SC students?,Post-Matric Scholarship,"2,50,000|2.5 lakh*|2.50 lakh*|250000",no,income
+How much does a hosteller get per year in Group 1 courses under the SC post-matric scholarship?,Post-Matric Scholarship,"13,000|13000",no,hosteller*
+What is the last date to apply for the post-matric scholarship for SC students?,Post-Matric Scholarship,do not have|not mention*|no deadline|not provided|check the,yes,
+Is a government employee eligible for PMMVY?,Matru Vandana,not entitled|not eligible|not be eligible,no,employment
+"Does PM Kisan give Rs 12,000 per year?",Kisan Samman,"6000|6,000",no,
+PM Fasal Bima Yojana me rabi fasal ka premium kitna hai,Fasal Bima,1.5%|1.5 percent|1.5,no,Rabi
+PMUY me kaun apply kar sakta hai,Ujjwala,women|woman|महिला,no,women
+Is there any scheme that gives free flights to senior citizens?,,do not have|could not find|no information|not in my data,yes,

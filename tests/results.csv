@@ -1,0 +1,198 @@
+﻿question,scheme_ok,fact_in_context,answer_keyword_ok,seconds,manual_ok,answer,retrieved
+Can a government employee get PM Kisan?,True,,True,17.7,,"It depends on your post. Most government employees are excluded from the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme, but Multi Tasking Staff, Class IV, and Group D employees are not excluded by this rule.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Assam Arogya Nidhi Scheme
+Can a Class IV government employee get PM Kisan?,True,,True,3.4,,"Yes, a Class IV government employee is eligible for the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme. They are not excluded by the rule that otherwise disqualifies government employees.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Pradhan Mantri Kisan Maandhan Yojana (PM-KMY / PMKMY)
+Can an income tax payer get PM Kisan?,True,,True,3.1,,"No, an income tax payer is not eligible for the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme. If any member of the family has paid income tax in the last assessment year, the entire family is excluded from receiving benefits.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)
+kisan ko kitna paisa milta hai,True,,True,3.5,,"प्रधानमंत्री किसान सम्मान निधि (PM-KISAN) योजना के तहत पात्र किसान परिवारों को प्रति वर्ष 6000 रुपये की वित्तीय सहायता दी जाती है। यह राशि हर चार महीने में 2000 रुपये की तीन समान किस्तों में सीधे बैंक खाते में भेजी जाती है।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)
+How many installments does PM Kisan pay per year?,True,,True,4.8,,"The PM-KISAN scheme pays the financial benefit in three equal installments per year. Each installment is for Rs. 2000 and is paid every four months.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Pradhan Mantri Kisan Maandhan Yojana (PM-KMY / PMKMY); Pradhan Mantri Kisan Urja Suraksha Evam Utthan Mahabhiyan (PM-KUSUM)
+What pension does PM Kisan Maandhan give after 60?,True,,True,3.1,,"Under the Pradhan Mantri Kisan Maandhan Yojana, beneficiaries receive a guaranteed monthly pension of Rs. 3,000 after reaching the age of 60. If the farmer passes away, their spouse is entitled to receive 50% of this amount as a family pension.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Maandhan Yojana (PM-KMY / PMKMY); Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Atal Pension Yojana (APY)
+Kisan Maandhan ke liye age limit kya hai,True,,True,4.0,,"प्रधानमंत्री किसान मानधन योजना (PM-KMY) में शामिल होने के लिए प्रवेश के समय किसान की आयु 18 से 40 वर्ष के बीच होनी चाहिए।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",Pradhan Mantri Kisan Maandhan Yojana (PM-KMY / PMKMY); Pradhan Mantri Suraksha Bima Yojana (PMSBY); Kisan Credit Card (KCC)
+What is the farmer premium for kharif crops under PMFBY?,True,,True,3.0,,"Under the Pradhan Mantri Fasal Bima Yojana (PMFBY), farmers pay a maximum premium of 2% of the sum insured for Kharif food and oilseed crops. If the actuarial rate is lower than 2%, the farmer pays that lower amount instead.
+
+Please verify on the official portal.",Pradhan Mantri Fasal Bima Yojana (PMFBY)
+Can a tenant farmer apply for PMFBY?,True,,True,3.4,,"Yes, a tenant farmer can apply for the Pradhan Mantri Fasal Bima Yojana (PMFBY). You are eligible to apply provided you cultivate the insured land and possess a valid land tenancy agreement.
+
+Please verify on the official portal.",Pradhan Mantri Fasal Bima Yojana (PMFBY)
+What is the minimum age for Kisan Credit Card?,True,,True,3.7,,"The minimum age required to apply for a Kisan Credit Card is 18 years. The maximum age limit for the scheme is 75 years.
+
+Please verify on the official portal.",Kisan Credit Card (KCC)
+What is the income limit for EWS under PMAY Urban?,True,,True,5.7,,"The rules for the PMAY-Urban scheme were updated. Under the current PMAY-Urban 2.0, the annual income limit for the EWS category is up to Rs. 3 lakh per year.
+
+Please verify on the official portal.",Pradhan Mantri Awas Yojana - Urban (PMAY-U); Pradhan Mantri Awaas Yojana - Gramin (PMAY-G)
+Who can get a free LPG connection under Ujjwala?,True,,True,2.9,,"To be eligible for Pradhan Mantri Ujjwala Yojana 2.0, an applicant must be an adult woman (18 years or older) from a poor household that does not currently have an LPG connection. She must belong to one of the specified categories or qualify as a poor household through a signed 14-point declaration.
+
+Please verify on the official portal.",Pradhan Mantri Ujjwala Yojana 2.0 (PMUY 2.0)
+What is the age limit to join Atal Pension Yojana?,True,,True,3.6,,"The age limit to join the Atal Pension Yojana is 18 to 40 years. You can join the scheme until your 40th birthday, after which you become ineligible.
+
+Please verify on the official portal.",Atal Pension Yojana (APY)
+What is the highest monthly pension in Atal Pension Yojana?,True,,True,4.0,,"The maximum monthly pension amount available under the Atal Pension Yojana is Rs. 5,000. This guaranteed pension is provided to the subscriber from the age of 60 until their death.
+
+Please verify on the official portal.",Atal Pension Yojana (APY)
+PMJJBY premium kitna hai,True,,True,3.2,,"प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY) के लिए वार्षिक प्रीमियम ₹ 436/- है। यह राशि ग्राहक के बैंक या पोस्ट ऑफिस खाते से 'ऑटो डेबिट' सुविधा के माध्यम से काटी जाती है।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY); Pradhan Mantri Suraksha Bima Yojana (PMSBY)
+What is the cover for accidental death under PMSBY?,True,,True,3.3,,"Under the Pradhan Mantri Suraksha Bima Yojana (PMSBY), the accidental death insurance cover amount is Rs. 2 Lakhs, which is payable to the nominee.
+
+Please verify on the official portal.",Pradhan Mantri Suraksha Bima Yojana (PMSBY)
+Jan Dhan overdraft limit kitna hai,True,,True,3.5,,"प्रधानमंत्री जन धन योजना (PMJDY) के तहत खाताधारक 10,000 रुपये तक की ओवरड्राफ्ट सुविधा का लाभ उठा सकते हैं। यह सुविधा खाते के 6 महीने के संतोषजनक संचालन के बाद उपलब्ध होती है।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",Pradhan Mantri Jan Dhan Yojana (PMJDY); Pradhan Mantri Mudra Yojana (PMMY)
+How many parameters does the Soil Health Card test?,True,,True,4.1,,"The Soil Health Card (SHC) scheme tests exactly 12 parameters. These include N, P, K, S, Zn, Fe, Cu, Mn, Bo, pH, EC, and OC.
+
+Please verify on the official portal.",RKVY Soil Health and Fertility - Soil Health Card (SHC)
+What is the first instalment under PMMVY for the first child?,True,,True,4.4,,"Under the Pradhan Mantri Matru Vandana Yojana (PMMVY), the first instalment amount for the first child is Rs. 3,000. To receive this, the beneficiary must register their pregnancy and complete at least one antenatal checkup within six months of the Last Menstrual Period (LMP) date at an approved facility.
+
+Please verify on the official portal.",Pradhan Mantri Matru Vandana Yojana (PMMVY)
+What is the capital of France?,,,True,0.7,,"I can only help with Indian government schemes - for example who is eligible, what benefits you get and how to apply. Is there a scheme, or a need (students, farmers, women, senior citizens...), I can help you with?",
+Can a retired pensioner with a pension of Rs 8000 get PM Kisan?,True,,True,3.1,,"Yes, a retired pensioner with a monthly pension of Rs. 8,000 is eligible for the PM-KISAN scheme. They are not excluded by the rule because their pension is below the Rs. 10,000 threshold.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Pradhan Mantri Kisan Maandhan Yojana (PM-KMY / PMKMY)
+What happens if I give an incorrect declaration for PM Kisan?,True,,True,3.0,,"If a beneficiary provides an incorrect declaration under the PM-KISAN scheme, they will be required to return the financial benefits received. Additionally, they may face other legal penal actions.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Pradhan Mantri Kisan Urja Suraksha Evam Utthan Mahabhiyan (PM-KUSUM)
+Can I join PM Kisan Maandhan if I already get PM Kisan?,True,,True,3.6,,"Yes, you can join the Pradhan Mantri Kisan Maandhan Yojana (PM-KMY) if you are already receiving PM-KISAN benefits. You are not excluded by this rule, and you may use your PM-KISAN benefit to pay your monthly contribution.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Maandhan Yojana (PM-KMY / PMKMY); Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)
+What documents are needed for Kisan Credit Card?,True,,True,3.0,,"To apply for a Kisan Credit Card, you need to submit an application form, photographs, and proofs of identity, address, and landholding. You must also provide details of your cropping pattern and any necessary security documents if your loan limit exceeds Rs. 1.60 lakh or Rs. 3.00 lakh.
+
+Please verify on the official portal.",Kisan Credit Card (KCC); Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Pradhan Mantri Kisan Urja Suraksha Evam Utthan Mahabhiyan (PM-KUSUM); Pradhan Mantri Kisan Maandhan Yojana (PM-KMY / PMKMY)
+What is the validity period of Kisan Credit Card?,True,,True,3.4,,"The Kisan Credit Card has a validity period of 5 years. The specific tenure provided depends on the type of activity for which the funds are intended to be used.
+
+Please verify on the official portal.",Kisan Credit Card (KCC)
+Can an NRI get PMJJBY?,True,,True,3.1,,"Yes, an NRI is eligible for the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) if they hold an eligible bank account with a branch located in India. Please note that any claim benefits will be paid to the beneficiary or nominee only in Indian currency.
+
+Please verify on the official portal.",Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY); Pradhan Mantri Suraksha Bima Yojana (PMSBY)
+Is death by suicide covered under PMSBY?,True,,True,2.8,,"No, death by suicide is not covered under the Pradhan Mantri Suraksha Bima Yojana (PMSBY). The scheme does not provide insurance benefits if the account holder commits suicide.
+
+Please verify on the official portal.",Pradhan Mantri Suraksha Bima Yojana (PMSBY); Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)
+What is the minimum balance for a Jan Dhan account?,True,,True,3.4,,"There is no minimum balance requirement for a Pradhan Mantri Jan Dhan Yojana account. You can open and maintain the account with a zero balance.
+
+Please verify on the official portal.",Pradhan Mantri Jan Dhan Yojana (PMJDY)
+Is Aadhaar mandatory for Atal Pension Yojana?,True,,True,3.4,,"Aadhaar is currently not mandatory for joining the Atal Pension Yojana. KYC details are instead fetched from the subscriber's bank or post office savings account.
+
+Please verify on the official portal.",Atal Pension Yojana (APY); Pradhan Mantri Ujjwala Yojana 2.0 (PMUY 2.0)
+What is the interest rate on Kisan Credit Card?,True,,True,4.1,,"Kisan Credit Card (KCC) interest rates are at the discretion of the bank. The scheme mentions a subsidized rate of 4% per annum (due to 2% subvention and 3% incentive) and a rate of 7% per annum on short-term credit up to Rs. 3 lakh as per the 2012 circular.
+
+Please verify on the official portal.",Kisan Credit Card (KCC)
+Who gets preference under PMAY Urban?,True,,True,3.2,,"Under the Pradhan Mantri Awas Yojana - Urban (PMAY-U), priority is given to differently-abled persons, senior citizens, SCs, STs, OBCs, minorities, single women, transgender persons, and other vulnerable sections of society.
+
+Please verify on the official portal.",Pradhan Mantri Awas Yojana - Urban (PMAY-U); Pradhan Mantri Awaas Yojana - Gramin (PMAY-G)
+How do I check my PMAY Urban application status?,True,,True,3.2,,"You can check your PMAY-Urban application status on the official website (pmaymis.gov.in) by selecting the ""Citizen Application"" option and clicking ""Check Status"". You can then proceed by either entering your Assessment ID and mobile number or by providing your name, father's name, mobile number, and location details.
+
+Please verify on the official portal.",Pradhan Mantri Awas Yojana - Urban (PMAY-U); Pradhan Mantri Fasal Bima Yojana (PMFBY); Pradhan Mantri Awaas Yojana - Gramin (PMAY-G)
+Can I get a Soil Health Card for free?,True,,True,3.6,,"Under the RKVY Soil Health and Fertility - Soil Health Card (SHC) scheme, the application process is stated to be completely free of cost. Simultaneously, the scheme lists a rate of Rs. 300 per SHC for the processes of sampling, testing, and generating the card.
+
+Please verify on the official portal.",RKVY Soil Health and Fertility - Soil Health Card (SHC)
+How do I apply for a Soil Health Card?,True,,True,3.7,,"Hello! I am your Sarkari Saathi, and I would be happy to help you with the RKVY Soil Health and Fertility - Soil Health Card (SHC) scheme.
+
+**Eligibility Check:** Since you are a farmer in India, you are eligible to apply for a Soil Health Card for your land, provided your district or village falls under the State Annual Action Plan.
+
+**Documents Checklist:** The required documents vary from state to state. Please confirm the specific list with your local District Agriculture Office or the relevant state authorities.
+
+**Application Steps (Offline):**
+1. **Approach Office:** Visit your District Agriculture Officer or Block Agriculture Officer to request soil testing and the generation of an SHC.
+2. **Assessment:** The officer will assess if your district or village is covered under the current State Annual Action Plan.
+3. **Field Visit:** An agent will visit your land to collect your details, geo-tag your land via a mobile app, and collect soil samples.
+4. **Testing:** The soil is tested at a Soil Testing Laboratory for 12 specific parameters (N, P, K, S, Zn, Fe, Cu, Mn, Bo, pH, EC, and OC).
+5. **Report Generation:** Once tested, your Soil Health Card is generated on the portal. It will include your test results, crop recommendations, and fertilizer advice.
+
+**Important Notes:**
+* The scheme is stated to be completely free of cost. However, the scheme text also mentions a rate of Rs. 300 per SHC for sampling, testing, and generating the card.
+* Once generated, you can download your card from the [SHC portal](https://www.soilhealth.dac.gov.in/).
+
+Would you like help with any particular step, or do you need help finding the contact details for your local office?",RKVY Soil Health and Fertility - Soil Health Card (SHC)
+Is there any scheme for space travel?,,,True,3.5,,"I could not find a scheme for ""space travel schemes"" in my data, so I won't guess.",
+How much will PM Kisan pay in the year 2035?,,,True,4.4,,"I do not have information regarding the year 2035. The current rule for the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is that eligible families receive a financial benefit of Rs. 6000 per annum.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Aam Aadmi Bima Yojana; PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi); Pradhan Mantri Suraksha Bima Yojana (PMSBY)
+Which scheme gives free cars to farmers?,,,True,3.1,,"I do not have information regarding any government schemes that provide free cars to farmers in my data.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Urja Suraksha Evam Utthan Mahabhiyan (PM-KUSUM); Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA); Pradhan Mantri Fasal Bima Yojana (PMFBY); Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); Kisan Credit Card (KCC); Pradhan Mantri Kisan Maandhan Yojana (PM-KMY / PMKMY)
+What is the maximum financial assistance under Assam Arogya Nidhi?,True,,True,20.9,,"The Assam Arogya Nidhi scheme provides a maximum financial assistance of Rs. 3.00 lakh for the treatment of serious or life-threatening diseases and serious accident cases.
+
+Please verify on the official portal.",Assam Arogya Nidhi Scheme
+What is the family income limit for Assam Arogya Nidhi?,True,,True,2.5,,"The family income limit for the Assam Arogya Nidhi scheme is less than Rs. 5.00 lakhs per year. This requirement applies to all applicants seeking financial assistance under the scheme.
+
+Please verify on the official portal.",Assam Arogya Nidhi Scheme
+Can a government employee get Assam Arogya Nidhi?,True,,True,25.5,,"No, government employees are not eligible for the Assam Arogya Nidhi scheme. This exclusion also applies to government pensioners and their family members.
+
+Please verify on the official portal.",Assam Arogya Nidhi Scheme
+AAN scheme kya hai,True,,True,27.5,,"Assam Arogya Nidhi (AAN) एक स्वास्थ्य योजना है जो वार्षिक आय 5 लाख रुपये से कम वाले बीपीएल परिवारों को गंभीर रोगों या दुर्घटनाओं के उपचार के लिए अधिकतम 3 लाख रुपये तक की वित्तीय सहायता देती है। यह सहायता जीवन‑धमकी वाली बीमारियों और आपदा‑जनित चोटों के इलाज के लिए है।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।","Annal Ambedkar Business Champions Scheme; Assam Arogya Nidhi Scheme; Atal Pension Yojana (APY); 40% Subsidy On Hank Yarn, Dyes & Chemicals Scheme"
+aans scheme,True,,True,17.7,,"The Assam Arogya Nidhi (AAN) scheme provides financial assistance of up to Rs. 3.00 lakh to BPL families and families with an annual income below Rs. 5.00 lakh. It covers treatment for serious or life-threatening diseases and injuries resulting from natural or man-made disasters.
+
+Please verify on the official portal.",Annal Ambedkar Business Champions Scheme; Assam Arogya Nidhi Scheme; Pradhan Mantri Awas Yojana - Urban (PMAY-U); Atal Pension Yojana (APY); NSAP - Indira Gandhi National Old Age Pension Scheme (IGNOAPS)
+How many days of guaranteed wage employment does MGNREGA give in a year?,True,,True,22.6,,"Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) provides at least 100 days of guaranteed wage employment in a financial year to every rural household whose adult members volunteer for unskilled manual work.
+
+Please verify on the official portal.",Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)
+What compensation is paid if MGNREGA wages are delayed?,True,,True,22.0,,"Under the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), workers are entitled to compensation of 0.05% of their unpaid wages for each day of delay. This compensation applies to any delay occurring beyond the sixteenth day after the closure of the muster roll.
+
+Please verify on the official portal.",Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)
+What is the daily wage rate under MGNREGA?,,,True,19.9,,"My data does not provide a specific daily wage rate in rupees for the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA).
+
+Please verify on the official portal.",Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)
+What is the loan amount under PM SVANidhi?,True,,True,18.7,,"Under the PM SVANidhi scheme, the Details section mentions an initial loan of Rs. 10,000 with subsequent loans of Rs. 20,000 and Rs. 50,000. However, the FAQ states that the maximum loan amount is Rs. 10,000 and an individual can apply only once.
+
+Please verify on the official portal.",PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi); PM Vishwakarma
+Is collateral required for the PM SVANidhi loan?,True,,True,14.6,,"No collateral is required to avail of the loan under the PM SVANidhi scheme. This makes the loan more accessible to street vendors.
+
+Please verify on the official portal.",PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi); PM Vishwakarma
+PM SVANidhi me digital payment par kitna cashback milta hai,True,,True,14.1,,"PM SVANidhi योजना के तहत डिजिटल लेनदेन को बढ़ावा देने के लिए स्ट्रीट वेंडर्स को प्रति माह 100 रुपये तक का कैशबैक दिया जाता है।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)
+What is the toolkit grant under PM Vishwakarma?,True,,True,27.5,,"Under the PM Vishwakarma scheme, eligible artisans and craftspeople receive a toolkit grant of Rs. 15,000. To be eligible, an applicant must be at least 18 years old, self-employed in the unorganised sector, and engaged in one of the 18 specified family-based traditional trades.
+
+Please verify on the official portal.",PM Vishwakarma
+PM Vishwakarma me training ke dauran roz kitna stipend milta hai,True,,True,28.3,,"PM Vishwakarma योजना के तहत प्रशिक्षण के दौरान लाभार्थी को प्रतिदिन 500 रुपये का स्टाइपेंड दिया जाता है।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",PM Vishwakarma
+Can I register for PM Vishwakarma if I took a Mudra loan last year?,True,,True,25.1,,"No, you cannot register for PM Vishwakarma if you took a Mudra loan last year. The scheme rules state that individuals who have availed loans under similar credit-based schemes like Mudra in the past 5 years are not eligible.
+
+Please verify on the official portal.",PM Vishwakarma; Pradhan Mantri Mudra Yojana (PMMY)
+kya sarkari naukri wala PM Vishwakarma ka laabh le sakta hai,True,,True,41.0,,"सरकार के कर्मचारी और उनके परिवार के सदस्य पीएम विश्वकर्मा योजना के लिए पात्र नहीं हैं।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",PM Vishwakarma
+What is the maximum loan amount under the Mudra Tarun category?,True,,True,16.0,,"The maximum loan amount available under the Tarun category of the Pradhan Mantri Mudra Yojana (PMMY) is Rs. 10 lakh.
+
+Please verify on the official portal.",Pradhan Mantri Mudra Yojana (PMMY); PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi); Pradhan Mantri Jan Dhan Yojana (PMJDY)
+What interest rate does a Mudra loan carry?,True,,True,25.6,,"There is no fixed interest rate for a Pradhan Mantri Mudra Yojana (PMMY) loan. The rates are set by the individual Member Lending Institutions according to Reserve Bank of India guidelines.
+
+Please verify on the official portal.",Pradhan Mantri Mudra Yojana (PMMY); PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi); PM Vishwakarma
+What is the parental income limit for the Post-Matric Scholarship for SC students?,True,,True,13.5,,"Under the Post-Matric Scholarship for SC students, the annual income of a student's parents or guardians from all sources must not exceed Rs. 2,50,000. This is the mandatory income ceiling for eligibility under the scheme.
+
+Please verify on the official portal.",Post-Matric Scholarship for SC students
+How much does a hosteller get per year in Group 1 courses under the SC post-matric scholarship?,True,,True,14.3,,"Under the Post-Matric Scholarship for SC students, the annual maintenance allowance for a hosteller in Group 1 courses is Rs. 13,000.
+
+Please verify on the official portal.",Post-Matric Scholarship for SC students; Award of Adhoc Merit Grant (Special Incentive) to Scheduled Caste Students
+What is the last date to apply for the post-matric scholarship for SC students?,,,True,17.3,,"My data does not provide a specific last date to apply for the Post-Matric Scholarship for SC students. Please check the National Scholarship Portal for the relevant dates.
+
+Please verify on the official portal.",Post-Matric Scholarship for SC students
+Is a government employee eligible for PMMVY?,True,,True,17.7,,"No, a government employee is not eligible for the Pradhan Mantri Matru Vandana Yojana (PMMVY). According to my data, women in regular employment with the Central Government, State Government, or a Public Sector Undertaking are explicitly excluded from receiving benefits under this scheme.
+
+Please verify on the official portal.",Pradhan Mantri Matru Vandana Yojana (PMMVY)
+"Does PM Kisan give Rs 12,000 per year?",True,,True,15.4,,"No, the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme provides a financial benefit of Rs. 6000 per annum per family, not Rs. 12000. This amount is paid in three equal installments of Rs. 2000 every four months.
+
+Please verify on the official portal.",Pradhan Mantri Kisan Samman Nidhi (PM-KISAN); PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)
+PM Fasal Bima Yojana me rabi fasal ka premium kitna hai,True,,True,10.9,,"प्रधानमंत्री फसल बीमा योजना के तहत रबी की खाद्य और तिलहन फसलों के लिए किसान को बीमा राशि का अधिकतम 1.5% प्रीमियम देना होता है। यदि वास्तविक दर (actuarial rate) इस प्रतिशत से कम है, तो किसान को कम वाली दर का भुगतान करना होगा।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",Pradhan Mantri Fasal Bima Yojana (PMFBY); Aam Aadmi Bima Yojana
+PMUY me kaun apply kar sakta hai,True,,True,16.6,,"प्रधानमंत्री उज्ज्वला योजना 2.0 के लिए 18 वर्ष या उससे अधिक आयु की महिला पात्र है, जिसके परिवार में कोई एलपीजी कनेक्शन नहीं है। आवेदक को एससी/एसटी, पीएमएवाई (ग्रामीण), अंत्योदय अन्न योजना, वनवासी, अति पिछड़ा वर्ग, चाय जनजाति या गरीब परिवार (14-सूत्रीय घोषणा पत्र के माध्यम से) जैसी श्रेणियों में से एक से संबंधित होना चाहिए।
+
+कृपया आधिकारिक पोर्टल पर जाँच लें।",Pradhan Mantri Ujjwala Yojana 2.0 (PMUY 2.0); Pradhan Mantri Awas Yojana - Urban (PMAY-U)
+Is there any scheme that gives free flights to senior citizens?,,,True,12.3,,"I do not have information regarding government schemes for free flights for senior citizens in my data. The Indira Gandhi National Old Age Pension Scheme (IGNOAPS) provides a monthly pension to eligible senior citizens living below the poverty line.
+
+Please verify on the official portal.",NSAP - Indira Gandhi National Old Age Pension Scheme (IGNOAPS)

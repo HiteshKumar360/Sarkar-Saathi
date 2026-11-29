@@ -1,0 +1,5 @@
+sentence-transformers
+huggingface_hub
+faiss-cpu
+openai
+streamlit
