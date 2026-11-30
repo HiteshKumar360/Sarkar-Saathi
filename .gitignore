@@ -1,5 +1,12 @@
 venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
 data/audio/
 index/
-__pycache__/
-.env
+*.log
+.vscode/
