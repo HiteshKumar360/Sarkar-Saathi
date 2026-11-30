@@ -15,7 +15,7 @@ def get_schemes_dir():
         return local, "local:" + local
 
     repo = os.environ.get("HF_DATASET", DEFAULT_REPO)
-    revision = os.environ.get("HF_DATASET_REVISION") or None   # optional: pin a commit or branch
+    revision = os.environ.get("HF_DATASET_REVISION") or None  
     from huggingface_hub import snapshot_download
     kwargs = dict(repo_id=repo, repo_type="dataset", revision=revision, allow_patterns=["*.txt"])
     try:

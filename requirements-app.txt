@@ -3,3 +3,5 @@ huggingface_hub
 faiss-cpu
 openai
 streamlit
+python-dotenv
+numpy

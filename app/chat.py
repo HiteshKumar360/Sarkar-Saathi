@@ -6,22 +6,19 @@ PROFILE_KEYS = ["category", "gender", "age", "state", "education", "course", "in
                 "occupation", "disability", "marital_status", "religion"]
 INTENTS = ["discover", "details", "recommend", "apply", "question", "other"]
 
-# ---------------------------------------------------------------------------
-# Memory
-# ---------------------------------------------------------------------------
 class ChatMemory:
     """Short-term memory of one chat. It is kept only in this session."""
 
     def __init__(self, max_turns=10):
         self.max_turns = max_turns
-        self.turns = []          # {"q", "a", "sources", "intent", "note"}
-        self.profile = {}        # facts the user told us
+        self.turns = []          
+        self.profile = {}        
         self.name = None
-        self.topic = None        # what the user is looking for, e.g. "scholarships for post graduate students"
-        self.focus = None        # scheme being discussed
-        self.candidates = []     # schemes we offered last
-        self.top_pick = None     # the best match named in the last recommendation
-        self.force_lang = None   # "en" or "hi" for one turn, set when the user asks to switch language
+        self.topic = None                                                                                      
+        self.focus = None                                
+        self.candidates = []                              
+        self.top_pick = None                                                      
+        self.force_lang = None                                                                         
 
     def add(self, q, reply):
         self.turns.append({"q": q, "a": reply["text"], "sources": reply.get("sources", []),
@@ -39,9 +36,9 @@ class ChatMemory:
 def profile_text(profile):
     return "; ".join(f"{k}: {v}" for k, v in profile.items()) or "nothing yet"
 
-# ---------------------------------------------------------------------------
-# Scheme names without loading the models
-# ---------------------------------------------------------------------------
+                                                                             
+                                         
+                                                                             
 def _all_names():
     """All scheme names. Uses the light catalog (chunks.json only); falls back to rag.all_scheme_names()."""
     try:
@@ -52,9 +49,9 @@ def _all_names():
         pass
     return rag.all_scheme_names()
 
-# ---------------------------------------------------------------------------
-# Language and small talk (fixed replies, so nothing can be made up)
-# ---------------------------------------------------------------------------
+                                                                             
+                                                                    
+                                                                             
 HINGLISH = {"namaste", "namaskar", "pranam", "shukriya", "shukria", "dhanyavad", "dhanyawad",
             "dhanyavaad", "kaise", "kaun", "aapka", "aap", "tum", "tumhara", "accha", "acha",
             "theek", "thik", "alvida", "kya"}
@@ -89,7 +86,7 @@ def _tokens(msg):
 
 HINGLISH |= {"hai", "hain", "mujhe", "mera", "meri", "mere", "nahi", "nhi", "chahiye", "batao", "bataiye",
              "bataye", "liye", "mein", "hum", "hamara", "hamare", "karo", "kijiye", "wala", "wali", "kaam"}
-HINGLISH_WEAK = {"ka", "ki", "ke", "ko", "se", "bhi"}     # only count when two or more appear
+HINGLISH_WEAK = {"ka", "ki", "ke", "ko", "se", "bhi"}                                         
 
 def _is_hindi(msg):
     """Hindi (Devanagari) or Hinglish. Words like KISAN or YOJANA alone do not count: they appear in English text too."""
@@ -148,7 +145,7 @@ def _with_name(text, name, comma=False):
 def _small_talk_reply(kind, hindi, name):
     n_schemes = 0
     if kind == "who":
-        n_schemes = len(_all_names())       # light lookup: does not load the embedding models
+        n_schemes = len(_all_names())                                                         
     R = {
         "greeting": (
             "Hi{n}! I'm Sarkari Saathi, your guide to Indian government schemes. You can ask me things like "
@@ -219,15 +216,15 @@ def quick_reply(msg, memory):
     if toks and len(toks) <= 3 and all(t in ACK for t in toks):
         return _small_talk_reply("ack", hindi, memory.name), "ack", ""
 
-    # a greeting in front of a real question: "hello, any schemes for students?"
+                                                                                
     if toks[0] in GREET_CORE and core:
         rest = re.sub(r"^\s*\S+[\s,.!:-]*", "", msg, count=1)
         return "", "greeting_prefix", rest
     return "", "", msg
 
-# ---------------------------------------------------------------------------
-# Understanding the message (one model call; falls back to simple rules)
-# ---------------------------------------------------------------------------
+                                                                             
+                                                                        
+                                                                             
 def _parse_json(text):
     m = re.search(r"\{.*\}", text or "", re.S)
     if not m:
@@ -271,7 +268,7 @@ def _fast_route(msg, memory):
     if len(_tokens(msg)) > 6 or not (memory.focus or memory.top_pick or memory.candidates):
         return None
     if mentioned_schemes(msg, _all_names()):
-        return None              # the user names a scheme: let the router resolve which one
+        return None                                                                         
     a = heuristic_analysis(msg, memory)
     return a if a["intent"] == "apply" else None
 
@@ -316,9 +313,9 @@ JSON keys:
             "topic": data.get("topic") or None,
             "query": (data.get("query") or msg).strip() or msg}
 
-# ---------------------------------------------------------------------------
-# Building the text the model may use
-# ---------------------------------------------------------------------------
+                                                                             
+                                     
+                                                                             
 def _first(chunks, limit):
     return chunks[0]["text"][:limit] if chunks else ""
 
@@ -338,7 +335,7 @@ def build_context(names, mode):
         elif mode == "recommend":
             body = "\n".join([_first(overview, 500), _first(benefits, 700),
                               "\n".join(c["text"] for c in elig)[:2200]])
-        else:   # apply
+        else:          
             apply_c = rag.scheme_sections(s, ["Application Process", "Documents Required", "Apply Now",
                                               "Official References"])
             faq = [c for c in rag.scheme_sections(s, ["Frequently Asked Questions"])
@@ -407,7 +404,7 @@ def _stream_text(system, user, sentinel=None):
             raise
         parts.append("\n\n(The reply was cut off. Please ask again.)")
     text = "".join(parts).strip()
-    if mode == "hold" and not text.startswith(sentinel):      # short reply that ended before the buffer filled
+    if mode == "hold" and not text.startswith(sentinel):                                                       
         yield ("token", "".join(held))
     return text
 
@@ -416,9 +413,9 @@ def not_found_reply(topic, hindi=False):
         return f"मुझे अपने डेटा में \"{topic}\" के लिए कोई योजना नहीं मिली, इसलिए मैं अंदाज़ा नहीं लगाऊँगा।"
     return f"I could not find a scheme for \"{topic}\" in my data, so I won't guess."
 
-# ---------------------------------------------------------------------------
-# The flows
-# ---------------------------------------------------------------------------
+                                                                             
+           
+                                                                             
 def do_discover(msg, a, memory):
     query = a["query"] or msg
     yield ("status", "Searching schemes...")
@@ -447,7 +444,7 @@ Task: the user asked which schemes exist for: {memory.topic or query}.
 
 def do_recommend(msg, a, memory):
     if not memory.candidates and (a.get("topic") or memory.topic):
-        # nothing has been offered yet, so this is really "which schemes exist for my need?"
+                                                                                            
         return (yield from do_discover(msg, a, memory))
     if not memory.topic and not memory.candidates and not memory.profile:
         return {"text": ("Happy to help! What kind of support are you looking for - for example a scholarship, "
@@ -591,9 +588,9 @@ DETAILS_ASK_EN = ("Thanks, I've noted that. What kind of help are you looking fo
                   "pension, insurance or housing?")
 DETAILS_ASK_HI = "धन्यवाद, मैंने नोट कर लिया। आप किस तरह की मदद ढूँढ रहे हैं - जैसे स्कॉलरशिप, लोन, पेंशन, बीमा या आवास?"
 
-# ---------------------------------------------------------------------------
-# One turn of the chat
-# ---------------------------------------------------------------------------
+                                                                             
+                      
+                                                                             
 def chat_stream(message, memory):
     """Yields ("status", text) and ("token", text) while working, then ("done", reply).
 
@@ -609,7 +606,7 @@ def chat_stream(message, memory):
 
     msg_for_flow = msg
     lang = language_request(msg)
-    if lang:                                   # "english please" / "hindi mein batao": answer the last question again
+    if lang:                                                                                                          
         prev = next((t for t in reversed(memory.turns)
                      if t.get("intent") in ("discover", "recommend", "apply", "question")), None)
         if not prev:
@@ -638,7 +635,7 @@ def chat_stream(message, memory):
         if intent == "details":
             intent = "recommend" if (memory.topic or memory.candidates) else "details"
         if intent == "other" and SCHEME_WORDS.search(msg_for_flow):
-            intent = "discover"                # the router sometimes calls "schemes for X" off-topic; search anyway
+            intent = "discover"                                                                                     
 
         if intent == "discover":
             reply = yield from do_discover(msg_for_flow, a, memory)
