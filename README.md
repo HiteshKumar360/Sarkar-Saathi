@@ -9,12 +9,16 @@ text, shows the source link, and says so when it does not know instead of guessi
 > **Not an official government service.** Answers come from a snapshot of scheme pages (October 2026). Rules change,
 > so always confirm on the official portal linked under each answer before you apply.
 
+**🔴 Live demo: <http://172.198.70.207:8501/>**
+(If it is down, run it locally with the [Quick start](#quick-start).)
+
 <p align="center">
   <img src="screenshots/01-home-light.png" alt="Sarkari Saathi home screen, light theme" width="92%">
 </p>
 
 ## Contents
 
+- [Live demo](#live-demo)
 - [Features](#features)
 - [Screenshots](#screenshots)
 - [How it works](#how-it-works)
@@ -26,6 +30,13 @@ text, shows the source link, and says so when it does not know instead of guessi
 - [Troubleshooting](#troubleshooting)
 - [Limitations](#limitations)
 - [Privacy](#privacy)
+
+## Live demo
+
+Try it here: **<http://172.198.70.207:8501/>**
+
+- The link uses plain HTTP, so don't type personal details such as Aadhaar or phone numbers.
+- Try: *"Can a Class IV government employee get PM Kisan?"* or *"Mai 30 saal ka kisan hu, Punjab se"*.
 
 ## Features
 
@@ -72,13 +83,13 @@ flowchart LR
 ```
 
 1. **Data.** Scheme pages from [myScheme](https://www.myscheme.gov.in) are stored in the
-   [`Hitesh-Ka4/govschemes`](https://huggingface.co/datasets/Hitesh-Ka4/govschemes) dataset (37 schemes in the
+   [`Hitesh-Ka4/govschemes`](https://huggingface.co/datasets/Hitesh-Ka4/govschemes) dataset (almost 200 schemes in the
    current index), with short plain-language notes added for tricky rules.
 2. **Chunking.** Each scheme file is cut by section (Benefits, Eligibility, Exclusions, FAQs, notes), so an answer is
    never split from its heading.
-3. **Search.** The question is turned into a vector and compared with all 916 chunks. Hindi and Hinglish questions
-   are rewritten into English first. Acronyms such as PMSBY, KCC or AAN add the full scheme name. Questions about
-   amounts also pull in the scheme's *Benefits* section.
+3. **Search.** The question is turned into a vector and compared with every chunk in the index. Hindi and Hinglish
+   questions are rewritten into English first. Acronyms such as PMSBY, KCC or AAN add the full scheme name. Questions
+   about amounts also pull in the scheme's *Benefits* section.
 4. **Answer.** The model is told to use only the retrieved text, to follow the notes, to keep exceptions, and to say
    "I do not have that information" otherwise. Links that are not in the text are removed.
 5. **Conversation.** A small router decides whether the message is a discovery, details, recommendation, apply or
@@ -176,22 +187,22 @@ Typical answer time is 3 to 5 seconds with the Gemini flash-lite model when the 
 
 ```text
 sarkari-saathi/
-├── ui.py                  
+├── ui.py                  # Streamlit web app (home, categories, saved schemes, filter, help, chat)
 ├── app/
-│   ├── chat.py            
-│   ├── rag.py             
-│   ├── ingest.py          
-│   ├── data_source.py     
-│   ├── evaluate.py        
-│   └── main.py            
-├── index/                 
-├── tests/                 
-├── embed_index.py         
-├── convert_index.py       
-├── .streamlit/config.toml 
-├── .env.example           
-├── requirements-app.txt
-└── Dockerfile
+│   ├── chat.py            # Router, conversation memory, prompts, guards, model fallback
+│   ├── rag.py             # Query rewrite, embedding, vector search, optional reranker
+│   ├── ingest.py          # Chunks the scheme files and builds the search index
+│   ├── data_source.py     # Loads the scheme dataset from Hugging Face
+│   ├── evaluate.py        # Runs the test questions and writes the results
+│   └── main.py            # Command line: ui, chat, ask, status, llmtest, doctor, ingest ...
+├── index/                 # Chunks, vectors and metadata used for search
+├── tests/                 # questions.csv and the hand-graded results
+├── embed_index.py         # Builds the Gemini-embeddings vectors (no torch needed)
+├── convert_index.py       # Converts the index so the app can search without faiss
+├── .streamlit/config.toml # Streamlit theme and server settings
+├── .env.example           # Template for your settings and keys
+├── requirements-app.txt   # Python dependencies
+└── Dockerfile             # Container build for running anywhere
 ```
 
 ## Troubleshooting
@@ -212,6 +223,9 @@ a second provider; run `python app/main.py llmtest`.
 
 **Wrong or stale answers after changing the data.** Rebuild with `ingest`, then run `embed_index.py` again.
 
+**The live demo does not open.** The server may be stopped, or its public IP may have changed after a restart.
+Run the app locally with the [Quick start](#quick-start).
+
 ## Limitations
 
 - The data is a snapshot of almost 200 schemes (central schemes plus a few state schemes). It is not a complete list of
@@ -219,14 +233,10 @@ a second provider; run `python app/main.py llmtest`.
 - Answers depend on third-party AI services, so quality and speed vary with their load.
 - Hindi and Hinglish work well on the tested questions, but the Hindi test set is small.
 - It does not check your documents or apply for you; it only explains and links to the official process.
+- The live demo runs over plain HTTP.
 
 ## Privacy
 
 Messages are kept in the browser session only and are cleared with **Clear chat and details**. To write answers, what
 you type is sent to the AI services configured in `.env` (Google Gemini; optionally Groq), and to the Gemini
-embeddings API if you use it. Do not type passwords, PINs or Aadhaar numbers.
-
-## Acknowledgements
-
-Scheme text comes from the Government of India's [myScheme](https://www.myscheme.gov.in) portal. The plain-language
-"Author Notes" in the dataset are interpretations added for this project and are marked as such.
+embeddings API if `EMBED_BACKEND=api`. Nothing is stored on the server. Do not enter Aadhaar, bank or phone numbers.
